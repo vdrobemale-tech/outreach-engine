@@ -1,0 +1,12 @@
+Subject: Quick idea for {company_name}
+
+Hi {first_name},
+
+I noticed {company_name} is scaling engineering efforts.
+
+I build automation systems that reduce repetitive workflows and operational overhead.
+
+Would love to connect and share some ideas.
+
+Best,
+{sender_name}
